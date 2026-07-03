@@ -1,0 +1,8 @@
+{
+	"dirs": ["res://"],
+	"include_subdirs": true,
+	"prefix": "test_",
+	"ignore_pause": true,
+	"should_exit": true,
+	"log_level": 1
+}
